@@ -76,7 +76,7 @@
         'automattic/jetpack-classic-theme-helper' => array(
             'pretty_version' => '0.15.16-alpha.1796915388',
             'version' => '0.15.16.0-alpha1796915388',
-            'reference' => '51825f22e0ef6c4db4e4013ab172a9a64802c4e2',
+            'reference' => '48a15b881c598e2ae41fa3e0b50e81dd0c8260e2',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-classic-theme-helper',
             'aliases' => array(),
@@ -254,9 +254,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-post-media' => array(
-            'pretty_version' => '0.3.7-alpha.1796918272',
-            'version' => '0.3.7.0-alpha1796918272',
-            'reference' => '3fdac51514f3da7572f03927f95f03680ea4350c',
+            'pretty_version' => '0.3.7',
+            'version' => '0.3.7.0',
+            'reference' => '43ea95713f35a8b456ef167a0207246118abc126',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-post-media',
             'aliases' => array(),
