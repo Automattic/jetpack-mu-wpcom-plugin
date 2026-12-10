@@ -201,6 +201,7 @@ class ComposerStaticInitd9d132a783958a00a2c7cccff60ca42d_jetpack_mu_wpcom_plugin
         'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Article_Rating' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-article-rating.php',
         'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Authenticate' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-authenticate.php',
         'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_CTA' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-cta.php',
+        'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Classify_Chat' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-classify-chat.php',
         'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-controller.php',
         'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Email_Support_Enabled' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-email-support-enabled.php',
         'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Fetch_Post' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-fetch-post.php',
