@@ -791,6 +791,7 @@ return array(
     'Verbum_Asset_Loader' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/verbum-comments/assets/class-verbum-asset-loader.php',
     'Verbum_Block_Utils' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/verbum-comments/assets/class-verbum-block-utils.php',
     'Verbum_Gutenberg_Editor' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/verbum-comments/assets/class-verbum-gutenberg-editor.php',
+    'WPCOM_Agent_Teaser' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-agent-teaser/class-wpcom-agent-teaser.php',
     'WPCOM_Enqueue_Dynamic_Script' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/common/wpcom-enqueue-dynamic-script/class-wpcom-enqueue-dynamic-script.php',
     'WPCOM_REST_API_V2_Endpoint_Jetpack_Launch_Site' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-jetpack-launch-site.php',
     'WPCOM_REST_API_V2_Endpoint_Jetpack_Woo_Bundle_Extensions' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-jetpack-woo-bundle-extensions.php',
