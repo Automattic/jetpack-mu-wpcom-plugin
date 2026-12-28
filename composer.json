@@ -5,11 +5,11 @@
 	"type": "wordpress-plugin",
 	"require": {
 		"php": ">=8.1",
-		"automattic/jetpack-composer-plugin": "^5.0.2-alpha",
+		"automattic/jetpack-composer-plugin": "^5.0.2",
 		"automattic/jetpack-mu-wpcom": "^6.13.0-alpha"
 	},
 	"require-dev": {
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"minimum-stability": "dev",
